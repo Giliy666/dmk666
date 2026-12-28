@@ -3,12 +3,9 @@
 
 // Default target microcontroller for DMK build system
 #define DEFAULT_MCU rp2040
+/* --- Matrix Settings --- */
+#define MATRIX_TYPE COL2ROW
 
-/* --- Modular Subsystem Options --- */
-
-
-// === Vial / VIA GUI Configuration ===
-// Protocol 12 for usevia.app
 #define VIA_V3
 #define VIAL_KEYBOARD_NAME "GCK_Keyboard"
 #define VIAL_VENDOR_ID 0xCAFE
@@ -16,8 +13,7 @@
 
 #include "pin_defs.h"
 
-/* --- Matrix Settings --- */
-#define MATRIX_TYPE COL2ROW
+
 #define DEBOUNCE 10
 
 // Row and column pins
