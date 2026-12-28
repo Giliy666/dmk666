@@ -51,8 +51,8 @@ const uint32_t keymap[][NUM_KEYS] = {
     [DEF] = {
         K_ESC, K_Q, K_W, K_E, K_R, K_T, K_Y, K_U, K_I, K_O, K_P, K_LBRC, K_RBRC, \
         K_TAB, K_A, K_S, K_D, K_F, K_G, K_H, K_J, K_K, K_L, K_SCLN, K_QUOT, K_ENT, \
-        K_LSHIFT, K_Z, K_X, K_C, K_V, K_B, K_N, K_M, K_COMM, K_DOT, K_SLSH, K_BSLS, K_RSHIFT, \
-        K_LCTRL, K_LGUI, K_LALT, K_SPC, K_RALT, K_RGUI, K_MENU, K_RCTRL, K_BSPC
+        K_SHFT, K_Z, K_X, K_C, K_V, K_B, K_N, K_M, K_COMM, K_DOT, K_SLSH, K_BSLS, K_SHFT, \
+        K_CTRL, K_LGUI, K_LALT, K_SPC, K_RALT, K_RGUI, K_MENU, K_CTRL, K_BSPC
     },
     [LOWER] = {
         K_TRNS, K_TRNS, K_TRNS, K_TRNS, K_TRNS, K_TRNS, K_TRNS, K_TRNS, K_TRNS, K_TRNS, K_TRNS, K_TRNS, K_TRNS, \
