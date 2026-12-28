@@ -5,10 +5,7 @@
 #define DEFAULT_MCU rp2040
 
 /* --- Modular Subsystem Options --- */
-#define NO_MOUSE
-#define NO_GAMEPAD
-#define NO_MIDI
-#define NO_LED
+
 
 // === Vial / VIA GUI Configuration ===
 // Protocol 12 for usevia.app
