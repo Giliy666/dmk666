@@ -65,6 +65,9 @@ jobs:
           - keyboard: pncateho
             mcu: nrf52840
             args: "-c --uf2"
+          - keyboard: gck_keyboard
+            mcu: rp2040
+            args: "-c --uf2" 
 
     steps:
       - name: Checkout Code
